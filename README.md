@@ -1,138 +1,74 @@
-&#x20;\<div align="center">
+Sobre mí
 
-# `fransdevcore`
+Soy desarrollador de software, enfocado en la creación de aplicaciones modernas, funcionales y escalables.
 
-### FRANS MENDOZA
+Mis principales intereses son el desarrollo Backend, la ingeniería Full Stack y la arquitectura de software. Me gusta transformar ideas en soluciones tecnológicas, diseñar APIs y desarrollar interfaces que ofrezcan una buena experiencia al usuario.
 
-**Full Stack Developer | Java & Spring Boot | Angular**
+🔭 Desarrollando aplicaciones Full Stack con Java, Spring Boot y Angular.
 
-Building software with purpose. Engineering solutions through code.
+🌱 Fortaleciendo mis conocimientos en arquitectura de software, seguridad y DevOps.
 
-\
+⚙️ Interesado en APIs REST, microservicios, diseño de bases de datos e integración de sistemas.
 
+🧠 Aprendiendo mediante proyectos prácticos y experimentación continua.
 
-\</div>
+🎯 Mi objetivo es desarrollar software confiable que resuelva problemas reales.
 
----
+🛠️ Tecnologías
 
-## 👨‍💻 About Me
+Backend: Java 25, Spring Boot, Spring Security, JWT, Spring Data JPA y microservicios.
 
-I'm a Software Developer focused on building modern, functional and scalable applications.
+Frontend: Angular 21, TypeScript, JavaScript, HTML5 y CSS3.
 
-My main interests are **Backend Development, Full Stack Engineering and Software Architecture**. I enjoy transforming ideas into practical software solutions, designing APIs and creating intuitive user experiences.
+Bases de datos: PostgreSQL, MySQL y SQL.
 
-- 🔭 Currently building full-stack applications with Java, Spring Boot and Angular.
-- 🌱 Continuously improving my skills in software architecture, security and DevOps.
-- ⚙️ Interested in REST APIs, microservices, database design and application security.
-- 🧠 Always learning, experimenting and turning knowledge into real projects.
-- 🎯 My goal is to develop reliable software that solves real-world problems.
+DevOps y herramientas: Docker, Docker Compose, Git, GitHub, Swagger / OpenAPI, IntelliJ IDEA y Visual Studio Code.
 
----
+En aprendizaje: RabbitMQ, Kubernetes, Inteligencia Artificial y tecnologías Cloud.
 
-## 🛠️ Technology Stack
+🚀 Proyectos destacados
 
-### Backend Development
+MSyncode: plataforma personal de biblioteca musical digital y reproducción oficial.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=java,spring,maven](https://skillicons.dev/icons?i=java,spring,maven)" /> \</p>
+Lavandería Noelia: sistema de gestión empresarial para pedidos, clientes, pagos, caja y procesos de facturación.
 
-- Java 25
-- Spring Boot
-- Spring Security
-- JWT Authentication
-- Spring Data JPA
-- RESTful APIs
-- Microservices
+SmartFix: sistema académico orientado a la gestión de equipos y operaciones de servicio técnico.
 
-### Frontend Development
+📚 Intereses profesionales
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=angular,ts,js,html,css](https://skillicons.dev/icons?i=angular,ts,js,html,css)" />
-\</p>
+Buenas prácticas de programación.
 
-- Angular 21
-- TypeScript
-- JavaScript
-- HTML5 & CSS3
-- Responsive Web Design
+Arquitectura y diseño de software.
 
-### Databases
+Programación orientada a objetos.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" /> \</p>
+Desarrollo de APIs e integración de servicios.
 
-- PostgreSQL
-- MySQL
-- Database Modeling
-- SQL
+Seguridad y autenticación de aplicaciones.
 
-### DevOps & Development Tools
+Diseño y administración de bases de datos.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=docker,git,github,idea,vscode](https://skillicons.dev/icons?i=docker,git,github,idea,vscode)" /> \</p>
+Desarrollo de aplicaciones escalables.
 
-- Docker & Docker Compose
-- Git & GitHub
-- Swagger / OpenAPI
-- IntelliJ IDEA
-- Visual Studio Code
+Automatización y despliegue de aplicaciones.
 
-### Currently Exploring
+💡 Mi filosofía de desarrollo
 
-\<p> \<img src="[https://skillicons.dev/icons?i=rabbitmq,kubernetes,linux](https://skillicons.dev/icons?i=rabbitmq,kubernetes,linux)" /> \</p>
+El buen software no consiste solamente en escribir código. Consiste en comprender problemas, diseñar soluciones y mejorar continuamente la manera en que construimos tecnología.
 
-- RabbitMQ
-- Kubernetes
-- Artificial Intelligence
-- Cloud technologies
+Creo en aprender desarrollando, documentar mis conocimientos y construir soluciones tecnológicas con un propósito claro.
 
----
+<div align="center">
 
-## 🚀 Featured Projects
+LET'S BUILD SOMETHING MEANINGFUL.
 
-### 01. MSyncode
+CONSTRUYAMOS ALGO SIGNIFICATIVO.
 
-**Digital Music Library & Streaming Platform**
+FRANSDEVCORE
 
-A personal project focused on developing a digital music platform with a Java backend, database integration and official music playback.
+GitHub Profile
 
-**Technologies:** Java · Spring Boot · PostgreSQL · REST API
-
-### 02. Lavandería Noelia
-
-**Laundry Management System**
-
-A business management solution designed to simplify service orders, customer management, payments, cash register operations and electronic invoicing workflows.
-
-**Technologies:** Java · Spring Boot · Spring Security · JWT · PostgreSQL · Angular · Docker
-
-### 03. SmartFix
-
-**Equipment Management System**
-
-A software solution focused on equipment management, service operations and structured backend development using a modern web architecture.
-
-**Technologies:** Java · Spring Boot · Angular · MySQL · REST API
-
----
-
-## 📚 Engineering Interests
-
-- Clean Code & SOLID Principles
-- Object-Oriented Programming
-- Software Architecture
-- API Design & Integration
-- Authentication & Authorization
-- Database Architecture
-- Agile Development
-- Containerization & Deployment
-
----
-
-## 📈 My Development Philosophy
-
-> Great software is not just about writing code. It's about understanding problems, designing solutions and continuously improving the way we build technology.
-
-I believe in learning by building, documenting what I learn and developing software with a clear purpose.
-
----
+</div>
 
 \<div align="center">
 
