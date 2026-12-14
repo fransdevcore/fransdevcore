@@ -1,23 +1,23 @@
-# 👋 Hola, soy Frans Mendoza
-**Software Developer | Backend, Full Stack & Software Architecture**
+# 👋 ¡Hola! Soy Frans Mendoza
+**Junior Software Developer • Backend Focused & Full Stack Enthusiast**
 
 ---
 
 ### 👨‍💻 Sobre mí
 
-Soy desarrollador de software, enfocado en la creación de aplicaciones modernas, funcionales y escalables.
+Soy desarrollador de software **Junior**, enfocado en la creación de aplicaciones modernas, funcionales y escalables.
 
-Mis principales intereses son el desarrollo Backend, la ingeniería Full Stack y la arquitectura de software. Me gusta transformar ideas en soluciones tecnológicas, diseñar APIs y desarrollar interfaces que ofrezcan una buena experiencia al usuario.
+Mis principales intereses son el desarrollo Backend con el ecosistema de **Java** y **Spring Boot**, la ingeniería **Full Stack** y la arquitectura de software. Me apasiona transformar ideas en soluciones tecnológicas bien estructuradas, diseñar APIs REST y construir interfaces que brinden una excelente experiencia de usuario. Siempre en constante aprendizaje y enfocado en la mejora continua.
 
-* 🔭 Desarrollando aplicaciones Full Stack con **Java**, **Spring Boot** y **Angular**.
-* 🌱 Fortaleciendo mis conocimientos en arquitectura de software, seguridad y DevOps.
-* ⚙️ Interesado en APIs REST, microservicios, diseño de bases de datos e integración de sistemas.
-* 🧠 Aprendiendo mediante proyectos prácticos y experimentación continua.
-* 🎯 Mi objetivo es desarrollar software confiable que resuelva problemas reales.
+* 🔭 **Desarrollando:** Aplicaciones Full Stack con **Java**, **Spring Boot** y **Angular**.
+* 🌱 **Fortaleciendo:** Fundamentos en arquitectura de software, seguridad y buenas prácticas DevOps.
+* ⚙️ **Construyendo:** APIs REST, microservicios, diseño de bases de datos e integración de sistemas.
+* 🧠 **Aprendiendo:** Mediante proyectos prácticos, documentación y experimentación continua.
+* 🎯 **Mi meta:** Crecer profesionalmente aportando valor en soluciones de software sólidas y confiables.
 
 ---
 
-### 🛠️ Tecnologías
+### 🛠️ Tecnologías y Herramientas
 
 **Backend:**  
 ![Java 25](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -48,7 +48,7 @@ Mis principales intereses son el desarrollo Backend, la ingeniería Full Stack y
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**En aprendizaje:**  
+**En aprendizaje activo:**  
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Inteligencia Artificial](https://img.shields.io/badge/Inteligencia_Artificial-412991?style=flat-square&logo=openai&logoColor=white)
@@ -62,14 +62,14 @@ Mis principales intereses son el desarrollo Backend, la ingeniería Full Stack y
   <tr>
     <td width="33%" valign="top">
       <h4>📁 <a href="https://github.com/fransdevcore">MSyncode</a></h4>
-      <p>Plataforma personal de biblioteca musical digital y reproducción oficial.</p>
+      <p>Plataforma personal de biblioteca musical digital y reproducción de música.</p>
       <p>
         <code>Java</code> <code>Spring Boot</code> <code>Angular</code>
       </p>
     </td>
     <td width="33%" valign="top">
       <h4>📁 <a href="https://github.com/fransdevcore">Lavandería Noelia</a></h4>
-      <p>Sistema de gestión empresarial para pedidos, clientes, pagos, caja y procesos de facturación.</p>
+      <p>Sistema de gestión empresarial para pedidos, clientes, pagos, caja y facturación.</p>
       <p>
         <code>Spring Boot</code> <code>Angular</code> <code>PostgreSQL</code>
       </p>
@@ -86,7 +86,40 @@ Mis principales intereses son el desarrollo Backend, la ingeniería Full Stack y
 
 ---
 
-### 📑 Intereses profesionales
+### 📊 Estadísticas de GitHub & Lenguajes
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=fransdevcore&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="100%"/>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fransdevcore&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" width="100%"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Metas y Logros
+
+![Continuous Learner](https://img.shields.io/badge/🏆_Continuous_Learner-2b3137?style=flat-square)
+![1K+ Commits](https://img.shields.io/badge/🏆_1K+_Commits-2b3137?style=flat-square)
+![Code Explorer](https://img.shields.io/badge/🏆_Code_Explorer-2b3137?style=flat-square)
+![Problem Solver](https://img.shields.io/badge/🏆_Problem_Solver-2b3137?style=flat-square)
+![Open Source Contributor](https://img.shields.io/badge/🏆_Open_Source_Contributor-2b3137?style=flat-square)
+
+---
+
+### 🎯 Estado actual & Crecimiento
+
+* **🔨 Actualmente desarrollando:** `MSyncode v2.0`
+* **📚 Estudiando:** `Kubernetes & Cloud Native`
+* **💻 En búsqueda activa:** `Abierto a mi primera oportunidad profesional como Junior Dev`
+
+---
+
+### 📚 Intereses profesionales
 
 ![Buenas prácticas](https://img.shields.io/badge/Buenas_prácticas_de_programación-2b3137?style=flat-square)
 ![Arquitectura](https://img.shields.io/badge/Arquitectura_y_diseño_de_software-2b3137?style=flat-square)
@@ -99,20 +132,28 @@ Mis principales intereses son el desarrollo Backend, la ingeniería Full Stack y
 
 ---
 
+### 💬 ¡Conectemos! / Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario-de-linkedin)
+[![Portafolio](https://img.shields.io/badge/Portafolio_Web-00A86B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://fransdevcore.github.io)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fransdevcore@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/fransdevcore)
+
+---
+
 ### 💡 Mi filosofía de desarrollo
 
-> El buen software no consiste solamente en escribir código. Consiste en comprender problemas, diseñar soluciones y mejorar continuamente la manera en que construimos tecnología.
+> *El buen software no consiste solamente en escribir código. Consiste en comprender problemas, diseñar soluciones y mejorar continuamente la manera en que construimos tecnología.*
 > 
-> Creo en aprender desarrollando, documentar mis conocimientos y construir soluciones tecnológicas con un propósito claro.
+> *Creo en aprender desarrollando, documentar mis conocimientos y construir soluciones tecnológicas con un propósito claro.*
 
 ---
 
 <div align="center">
 
-**LET'S BUILD SOMETHING MEANINGFUL.**
+**LET'S BUILD SOMETHING MEANINGFUL.**  
+**CONSTRUYAMOS ALGO SIGNIFICATIVO.**  
 
-**CONSTRUYAMOS ALGO SIGNIFICATIVO.**
-
-**FRANSDEVCORE**
+`FRANSDEVCORE`
 
 </div>
